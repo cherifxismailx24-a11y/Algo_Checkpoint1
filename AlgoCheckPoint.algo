@@ -1,0 +1,23 @@
+ALGORITHM checkpoint
+VAR
+    x:CHAR;
+    cc :INTEGER;= 0;
+    cw :INTEGER;= 1;
+    cv :INTEGER;= 0;
+BEGIN
+    REPEAT
+        Write("give a char");
+        Read("x")
+        cc:=cc+1;
+        IF (x=' ') THEN
+            cc:=cc+1;
+        END_IF
+        IF (x='a' OR x='e' OR x='u' OR x='i' OR x='y'OR x='o' OR x='A' OR x='E' OR x='I' OR x='O' OR x='U' OR x='Y') THEN
+            cv:=cv+1;
+        END_IF
+
+    UNTIL (x='.')
+write("Number of char :",cc)
+write("Number of Words :",cw)
+write("Number of Vowles :",cv)
+END
